@@ -37,7 +37,7 @@ class RenApp(tk.Tk):
         header = ttk.Frame(root, style="App.TFrame")
         header.pack(fill="x")
         ttk.Label(header, text="REN", style="Title.TLabel").pack(side="left")
-        ttk.Label(header, text="Push-to-talk AI companion", style="Muted.TLabel").pack(side="left", padx=(12, 0), pady=(10, 0))
+        ttk.Label(header, text="Desktop Interacting AI Companion", style="Muted.TLabel").pack(side="left", padx=(12, 0), pady=(10, 0))
 
         card = ttk.Frame(root, style="Card.TFrame", padding=16)
         card.pack(fill="x", pady=(20, 14))
