@@ -1,6 +1,6 @@
 param(
   [string]$Repo = "C:\Users\Farrel Satriano\SpeexLess-AI",
-  [string]$Branch = "Main",
+  [string]$Branch = "main",
   [int]$CheckEverySeconds = 20 #Editable
 )
 
